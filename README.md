@@ -22,8 +22,11 @@ Protected Public / Private Routes
 
 🛠 Tech Stack
 Frontend:React, Redux Toolkit
+
 Backend:Node.js, Express.js
+
 Database:MongoDB (Mongoose)
+
 Auth:JWT
 
 ⚙️ Setup Instructions

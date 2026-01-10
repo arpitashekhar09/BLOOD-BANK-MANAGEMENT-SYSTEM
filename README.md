@@ -21,11 +21,11 @@ Admin Dashboard & Analytics
 Protected Public / Private Routes
 
 🛠 Tech Stack
-Layer	Technology
-Frontend	React, Redux Toolkit
-Backend	Node.js, Express.js
-Database	MongoDB (Mongoose)
-Auth	JWT
+Frontend:React, Redux Toolkit
+Backend:Node.js, Express.js
+Database:MongoDB (Mongoose)
+Auth:JWT
+
 ⚙️ Setup Instructions
 1️⃣ Install Dependencies
 npm install
@@ -33,7 +33,6 @@ npm install
 2️⃣ Configure Environment Variables
 
 Create a .env file in root folder:
-
 PORT=8888  
 MONGO_URL=your_mongodb_connection_string  
 JWT_SECRET=your_secret_key  

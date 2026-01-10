@@ -1,44 +1,42 @@
 # Blood-Bank-Mern-Stack-Project
-Blood Bank Management System – MERN Stack
+🩸 Blood Bank Management System – MERN Stack
 
 A full-stack Blood Bank Management System built using MongoDB, Express.js, React, and Node.js.
-This project is designed to manage blood donors, hospitals, organizations and blood inventory efficiently.
+The application helps manage blood donors, hospitals, organizations and real-time blood inventory with secure authentication and role-based access.
 
-Features
+🚀 Features
 
-User authentication (Donor, Hospital, Organization, Admin)
+Secure User Authentication using JWT
 
-Blood inventory management (In / Out records)
+Role-based Access (Donor, Hospital, Organization, Admin)
 
-Donor, Hospital & Organization records
+Blood Inventory Management (In / Out Records)
 
-Stock calculation & analytics
+Real-time Blood Stock Tracking
 
-Admin panel with protected routes
+Donor, Hospital & Organization Management
 
-JWT based authentication
+Admin Dashboard & Analytics
 
-Tech Stack
+Protected Public / Private Routes
 
-Frontend: React, Redux Toolkit
-
-Backend: Node.js, Express.js
-
-Database: MongoDB (Mongoose)
-
-Authentication: JWT
-
-Setup Instructions
-1. Install Dependencies
+🛠 Tech Stack
+Layer	Technology
+Frontend	React, Redux Toolkit
+Backend	Node.js, Express.js
+Database	MongoDB (Mongoose)
+Auth	JWT
+⚙️ Setup Instructions
+1️⃣ Install Dependencies
 npm install
 
-2. Create Environment File
+2️⃣ Configure Environment Variables
 
-Create a .env file in root directory:
+Create a .env file in root folder:
 
-PORT=8888
-MONGO_URL=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
+PORT=8888  
+MONGO_URL=your_mongodb_connection_string  
+JWT_SECRET=your_secret_key  
 
-3. Run the Server
+3️⃣ Start the Server
 npm run server
